@@ -23,7 +23,7 @@ IMPORT=R4STD:TEXT_V1:1:1
 IMPORT=R4STD:CODEC_V1:1:1
 IMPORT=R4STD:SETTINGS_V1:1
 IMPORT=R4STD:CONFIG_V1:1
-ZIG_MODULE=r4std:Dependencies/r4std.zig
+ZIG_MODULE=r4std:../../Libraries/R4STD/Bindings/Zig/r4std.zig
 ZIG_MODULE=spectra_version:Version.zig
 ZIG_MODULE=desktop_diagnostics:../../Services/WindowService/Contract/desktop_diagnostics_v1.zig
 META=app.role=diagnostic
