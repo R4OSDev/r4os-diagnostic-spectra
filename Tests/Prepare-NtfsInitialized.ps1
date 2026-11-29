@@ -6,7 +6,7 @@ Set-StrictMode -Version Latest
 # source identity makes these small, fixed record edits intentional; this is
 # not a general NTFS editor and never changes the reference archive.
 $workspace = [IO.Path]::GetFullPath((Join-Path $PSScriptRoot '../../../..'))
-$archive = Join-Path $workspace 'Repositories/SDK/Tests/Fixture/Ntfs/NtfsFixtures0603.zip'
+$archive = Join-Path $workspace 'Repositories/Core/SDK/Tests/Fixture/Ntfs/NtfsFixtures0603.zip'
 $OutputPath = [IO.Path]::GetFullPath($OutputPath)
 if (Test-Path -LiteralPath $OutputPath) { throw 'Fixture destination already exists' }
 $zip = [IO.Compression.ZipFile]::OpenRead($archive)
